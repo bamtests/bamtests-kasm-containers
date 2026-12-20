@@ -1,5 +1,5 @@
-ARG BASE_TAG="1.14.0"
-ARG BASE_IMAGE="core-ubuntu-focal"
+ARG BASE_TAG="1.19.0-rolling-weekly"
+ARG BASE_IMAGE="core-ubuntu-jammy"
 FROM kasmweb/$BASE_IMAGE:$BASE_TAG
 USER root
 

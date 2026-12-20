@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -ex
-wget -q "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.4.5/obsidian_1.4.5_amd64.deb" -O obsidian.deb
+wget -q "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/obsidian_1.15.1_amd64.deb" -O obsidian.deb
 apt-get update
 apt-get install -y ./obsidian.deb
 rm  -f obsidian.deb
