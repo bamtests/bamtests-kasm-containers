@@ -1,4 +1,4 @@
-FROM kasmweb/ubuntu-jammy-dind-rootless:1.14.0
+FROM kasmweb/ubuntu-jammy-dind-rootless:1.19.0-rolling-weekly
 USER root
 
 ENV HOME /home/kasm-default-profile
